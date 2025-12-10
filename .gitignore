@@ -1,0 +1,5 @@
+.myenv
+.env
+._pycache_/
+.temp/
+__pycache__
